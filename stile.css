@@ -335,3 +335,7 @@ footer a { color: var(--grafite); }
 .lista .trappola { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .lista .esito-lista { margin: 12px 0 0; font-weight: 700; color: #F7883D; min-height: 1.6em; }
 .lista.fatto .riga, .lista.fatto .spunta { display: none; }
+
+/* lojas da app FAR (desde 2026-12-02, no lugar da lista d'attesa) */
+.negozi { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 26px; padding-top: 20px; border-top: 1px solid #55524E; }
+.negozi .bottone { margin-top: 0; }
